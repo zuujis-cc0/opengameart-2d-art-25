@@ -1,0 +1,351 @@
+abled.
+2014-08-03T16:43:24: Updater has never been run on the machine.
+2014-08-03T16:43:24: StartupUtility : Window is NOT Elapsed.
+2014-08-03T16:43:24: <<< Adobe Updater Log End <<<
+
+
+2014-08-03T18:25:32: >>> Adobe Updater Log Begin >>>
+2014-08-03T18:25:32: Application Version: 2.0.0.22
+2014-08-03T18:25:32: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-03T18:25:32: cmdline option: -logLevel = 2
+2014-08-03T18:25:32: StartupUtility : Loaded at startup/logon.
+2014-08-03T18:25:32: Non-admin user on Vista.. Checking for UAC now..
+2014-08-03T18:25:32: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-03T18:25:32: Updater has never been run on the machine.
+2014-08-03T18:25:32: StartupUtility : Window is NOT Elapsed.
+2014-08-03T18:25:32: <<< Adobe Updater Log End <<<
+
+
+2014-08-04T05:46:56: >>> Adobe Updater Log Begin >>>
+2014-08-04T05:46:56: Application Version: 2.0.0.22
+2014-08-04T05:46:56: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-04T05:46:56: cmdline option: -logLevel = 2
+2014-08-04T05:46:56: StartupUtility : Loaded at startup/logon.
+2014-08-04T05:46:56: Non-admin user on Vista.. Checking for UAC now..
+2014-08-04T05:46:56: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-04T05:46:57: Updater has never been run on the machine.
+2014-08-04T05:46:57: StartupUtility : Window is NOT Elapsed.
+2014-08-04T05:46:57: <<< Adobe Updater Log End <<<
+
+
+2014-08-04T09:00:00: >>> Adobe Updater Log Begin >>>
+2014-08-04T09:00:00: Application Version: 2.0.0.22
+2014-08-04T09:00:00: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-04T09:00:00: cmdline option: -logLevel = 2
+2014-08-04T09:00:00: StartupUtility : Loaded in scheduled mode.
+2014-08-04T09:00:00: Non-admin user on Vista.. Checking for UAC now..
+2014-08-04T09:00:00: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-04T09:00:00: StartupUtility: Calling LaunchExecutable for exe  = C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\AAM Updates Notifier.exe
+2014-08-04T09:00:00: App launched is (UTF8)=> = "C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\AAM Updates Notifier.exe"
+2014-08-04T09:00:00: <<< Adobe Updater Log End <<<
+
+
+2014-08-05T14:16:23: >>> Adobe Updater Log Begin >>>
+2014-08-05T14:16:23: Application Version: 2.0.0.22
+2014-08-05T14:16:23: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-05T14:16:23: cmdline option: -logLevel = 2
+2014-08-05T14:16:23: StartupUtility : Loaded at startup/logon.
+2014-08-05T14:16:23: Non-admin user on Vista.. Checking for UAC now..
+2014-08-05T14:16:23: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-05T14:16:23: Updater has never been run on the machine.
+2014-08-05T14:16:23: StartupUtility : Window is NOT Elapsed.
+2014-08-05T14:16:23: <<< Adobe Updater Log End <<<
+
+
+2014-08-05T14:25:49: >>> Adobe Updater Log Begin >>>
+2014-08-05T14:25:49: Application Version: 2.0.0.22
+2014-08-05T14:25:49: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-05T14:25:49: cmdline option: -logLevel = 2
+2014-08-05T14:25:49: StartupUtility : Loaded in scheduled mode.
+2014-08-05T14:25:49: Non-admin user on Vista.. Checking for UAC now..
+2014-08-05T14:25:49: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-05T14:25:49: StartupUtility: Calling LaunchExecutable for exe  = C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\AAM Updates Notifier.exe
+2014-08-05T14:25:49: App launched is (UTF8)=> = "C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\AAM Updates Notifier.exe"
+2014-08-05T14:25:49: <<< Adobe Updater Log End <<<
+
+
+2014-08-05T18:09:21: >>> Adobe Updater Log Begin >>>
+2014-08-05T18:09:21: Application Version: 2.0.0.22
+2014-08-05T18:09:21: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-05T18:09:21: cmdline option: -logLevel = 2
+2014-08-05T18:09:21: StartupUtility : Loaded at startup/logon.
+2014-08-05T18:09:21: Non-admin user on Vista.. Checking for UAC now..
+2014-08-05T18:09:21: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-05T18:09:21: Updater has never been run on the machine.
+2014-08-05T18:09:21: StartupUtility : Window is NOT Elapsed.
+2014-08-05T18:09:21: <<< Adobe Updater Log End <<<
+
+
+2014-08-06T17:09:24: >>> Adobe Updater Log Begin >>>
+2014-08-06T17:09:24: Application Version: 2.0.0.22
+2014-08-06T17:09:25: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-06T17:09:25: cmdline option: -logLevel = 2
+2014-08-06T17:09:25: StartupUtility : Loaded at startup/logon.
+2014-08-06T17:09:25: Non-admin user on Vista.. Checking for UAC now..
+2014-08-06T17:09:25: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-06T17:09:25: Updater has never been run on the machine.
+2014-08-06T17:09:25: StartupUtility : Window is NOT Elapsed.
+2014-08-06T17:09:25: <<< Adobe Updater Log End <<<
+
+
+2014-08-06T17:45:01: >>> Adobe Updater Log Begin >>>
+2014-08-06T17:45:01: Application Version: 2.0.0.22
+2014-08-06T17:45:01: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-06T17:45:01: cmdline option: -logLevel = 2
+2014-08-06T17:45:01: StartupUtility : Loaded in scheduled mode.
+2014-08-06T17:45:01: Non-admin user on Vista.. Checking for UAC now..
+2014-08-06T17:45:01: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-06T17:45:01: StartupUtility: Calling LaunchExecutable for exe  = C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\AAM Updates Notifier.exe
+2014-08-06T17:45:01: App launched is (UTF8)=> = "C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\AAM Updates Notifier.exe"
+2014-08-06T17:45:01: <<< Adobe Updater Log End <<<
+
+
+2014-08-06T18:43:46: >>> Adobe Updater Log Begin >>>
+2014-08-06T18:43:46: Application Version: 2.0.0.22
+2014-08-06T18:43:46: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-06T18:43:46: cmdline option: -logLevel = 2
+2014-08-06T18:43:46: StartupUtility : Loaded at startup/logon.
+2014-08-06T18:43:46: Non-admin user on Vista.. Checking for UAC now..
+2014-08-06T18:43:46: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-06T18:43:46: Updater has never been run on the machine.
+2014-08-06T18:43:46: StartupUtility : Window is NOT Elapsed.
+2014-08-06T18:43:46: <<< Adobe Updater Log End <<<
+
+
+2014-08-07T09:31:03: >>> Adobe Updater Log Begin >>>
+2014-08-07T09:31:03: Application Version: 2.0.0.22
+2014-08-07T09:31:03: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-07T09:31:03: cmdline option: -logLevel = 2
+2014-08-07T09:31:03: StartupUtility : Loaded at startup/logon.
+2014-08-07T09:31:03: Non-admin user on Vista.. Checking for UAC now..
+2014-08-07T09:31:03: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-07T09:31:03: Updater has never been run on the machine.
+2014-08-07T09:31:03: StartupUtility : Window is NOT Elapsed.
+2014-08-07T09:31:03: <<< Adobe Updater Log End <<<
+
+
+2014-08-07T09:45:01: >>> Adobe Updater Log Begin >>>
+2014-08-07T09:45:01: Application Version: 2.0.0.22
+2014-08-07T09:45:01: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-07T09:45:01: cmdline option: -logLevel = 2
+2014-08-07T09:45:01: StartupUtility : Loaded in scheduled mode.
+2014-08-07T09:45:01: Non-admin user on Vista.. Checking for UAC now..
+2014-08-07T09:45:01: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-07T09:45:01: StartupUtility: Calling LaunchExecutable for exe  = C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\AAM Updates Notifier.exe
+2014-08-07T09:45:01: App launched is (UTF8)=> = "C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\AAM Updates Notifier.exe"
+2014-08-07T09:45:01: <<< Adobe Updater Log End <<<
+
+
+2014-08-07T15:19:32: >>> Adobe Updater Log Begin >>>
+2014-08-07T15:19:32: Application Version: 2.0.0.22
+2014-08-07T15:19:32: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-07T15:19:32: cmdline option: -logLevel = 2
+2014-08-07T15:19:32: StartupUtility : Loaded at startup/logon.
+2014-08-07T15:19:32: Non-admin user on Vista.. Checking for UAC now..
+2014-08-07T15:19:32: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-07T15:19:32: Updater has never been run on the machine.
+2014-08-07T15:19:32: StartupUtility : Window is NOT Elapsed.
+2014-08-07T15:19:32: <<< Adobe Updater Log End <<<
+
+
+2014-08-08T05:31:42: >>> Adobe Updater Log Begin >>>
+2014-08-08T05:31:42: Application Version: 2.0.0.22
+2014-08-08T05:31:42: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-08T05:31:42: cmdline option: -logLevel = 2
+2014-08-08T05:31:42: StartupUtility : Loaded at startup/logon.
+2014-08-08T05:31:42: Non-admin user on Vista.. Checking for UAC now..
+2014-08-08T05:31:42: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-08T05:31:42: Updater has never been run on the machine.
+2014-08-08T05:31:42: StartupUtility : Window is NOT Elapsed.
+2014-08-08T05:31:42: <<< Adobe Updater Log End <<<
+
+
+2014-08-08T09:00:00: >>> Adobe Updater Log Begin >>>
+2014-08-08T09:00:00: Application Version: 2.0.0.22
+2014-08-08T09:00:00: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-08T09:00:00: cmdline option: -logLevel = 2
+2014-08-08T09:00:00: StartupUtility : Loaded in scheduled mode.
+2014-08-08T09:00:00: Non-admin user on Vista.. Checking for UAC now..
+2014-08-08T09:00:00: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-08T09:00:00: StartupUtility: Calling LaunchExecutable for exe  = C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\AAM Updates Notifier.exe
+2014-08-08T09:00:00: App launched is (UTF8)=> = "C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\AAM Updates Notifier.exe"
+2014-08-08T09:00:00: <<< Adobe Updater Log End <<<
+
+
+2014-08-08T14:55:17: >>> Adobe Updater Log Begin >>>
+2014-08-08T14:55:17: Application Version: 2.0.0.22
+2014-08-08T14:55:18: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-08T14:55:18: cmdline option: -logLevel = 2
+2014-08-08T14:55:18: StartupUtility : Loaded at startup/logon.
+2014-08-08T14:55:18: Non-admin user on Vista.. Checking for UAC now..
+2014-08-08T14:55:18: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-08T14:55:18: Updater has never been run on the machine.
+2014-08-08T14:55:18: StartupUtility : Window is NOT Elapsed.
+2014-08-08T14:55:18: <<< Adobe Updater Log End <<<
+
+
+2014-08-08T20:09:02: >>> Adobe Updater Log Begin >>>
+2014-08-08T20:09:02: Application Version: 2.0.0.22
+2014-08-08T20:09:02: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-08T20:09:02: cmdline option: -logLevel = 2
+2014-08-08T20:09:02: StartupUtility : Loaded at startup/logon.
+2014-08-08T20:09:02: Non-admin user on Vista.. Checking for UAC now..
+2014-08-08T20:09:02: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-08T20:09:02: Updater has never been run on the machine.
+2014-08-08T20:09:02: StartupUtility : Window is NOT Elapsed.
+2014-08-08T20:09:02: <<< Adobe Updater Log End <<<
+
+
+2014-08-09T01:17:25: >>> Adobe Updater Log Begin >>>
+2014-08-09T01:17:25: Application Version: 2.0.0.22
+2014-08-09T01:17:25: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-09T01:17:25: cmdline option: -logLevel = 2
+2014-08-09T01:17:25: StartupUtility : Loaded at startup/logon.
+2014-08-09T01:17:25: Non-admin user on Vista.. Checking for UAC now..
+2014-08-09T01:17:25: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-09T01:17:25: Updater has never been run on the machine.
+2014-08-09T01:17:25: StartupUtility : Window is NOT Elapsed.
+2014-08-09T01:17:25: <<< Adobe Updater Log End <<<
+
+
+2014-08-09T04:48:22: >>> Adobe Updater Log Begin >>>
+2014-08-09T04:48:22: Application Version: 2.0.0.22
+2014-08-09T04:48:22: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-09T04:48:22: cmdline option: -logLevel = 2
+2014-08-09T04:48:22: StartupUtility : Loaded at startup/logon.
+2014-08-09T04:48:22: Non-admin user on Vista.. Checking for UAC now..
+2014-08-09T04:48:22: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-09T04:48:22: Updater has never been run on the machine.
+2014-08-09T04:48:22: StartupUtility : Window is NOT Elapsed.
+2014-08-09T04:48:22: <<< Adobe Updater Log End <<<
+
+
+2014-08-09T05:38:56: >>> Adobe Updater Log Begin >>>
+2014-08-09T05:38:56: Application Version: 2.0.0.22
+2014-08-09T05:38:56: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-09T05:38:56: cmdline option: -logLevel = 2
+2014-08-09T05:38:56: StartupUtility : Loaded at startup/logon.
+2014-08-09T05:38:56: Non-admin user on Vista.. Checking for UAC now..
+2014-08-09T05:38:56: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-09T05:38:56: Updater has never been run on the machine.
+2014-08-09T05:38:56: StartupUtility : Window is NOT Elapsed.
+2014-08-09T05:38:56: <<< Adobe Updater Log End <<<
+
+
+2014-08-09T09:00:00: >>> Adobe Updater Log Begin >>>
+2014-08-09T09:00:00: Application Version: 2.0.0.22
+2014-08-09T09:00:00: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-09T09:00:00: cmdline option: -logLevel = 2
+2014-08-09T09:00:00: StartupUtility : Loaded in scheduled mode.
+2014-08-09T09:00:00: Non-admin user on Vista.. Checking for UAC now..
+2014-08-09T09:00:00: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-09T09:00:00: StartupUtility: Calling LaunchExecutable for exe  = C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\AAM Updates Notifier.exe
+2014-08-09T09:00:00: App launched is (UTF8)=> = "C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\AAM Updates Notifier.exe"
+2014-08-09T09:00:00: <<< Adobe Updater Log End <<<
+
+
+2014-08-09T21:08:39: >>> Adobe Updater Log Begin >>>
+2014-08-09T21:08:39: Application Version: 2.0.0.22
+2014-08-09T21:08:39: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-09T21:08:39: cmdline option: -logLevel = 2
+2014-08-09T21:08:39: StartupUtility : Loaded at startup/logon.
+2014-08-09T21:08:39: Non-admin user on Vista.. Checking for UAC now..
+2014-08-09T21:08:39: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-09T21:08:39: Updater has never been run on the machine.
+2014-08-09T21:08:39: StartupUtility : Window is NOT Elapsed.
+2014-08-09T21:08:39: <<< Adobe Updater Log End <<<
+
+
+2014-08-10T09:00:00: >>> Adobe Updater Log Begin >>>
+2014-08-10T09:00:00: Application Version: 2.0.0.22
+2014-08-10T09:00:00: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-10T09:00:00: cmdline option: -logLevel = 2
+2014-08-10T09:00:00: StartupUtility : Loaded in scheduled mode.
+2014-08-10T09:00:00: Non-admin user on Vista.. Checking for UAC now..
+2014-08-10T09:00:00: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-10T09:00:00: StartupUtility: Calling LaunchExecutable for exe  = C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\AAM Updates Notifier.exe
+2014-08-10T09:00:00: App launched is (UTF8)=> = "C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\AAM Updates Notifier.exe"
+2014-08-10T09:00:00: <<< Adobe Updater Log End <<<
+
+
+2014-08-11T01:58:00: >>> Adobe Updater Log Begin >>>
+2014-08-11T01:58:00: Application Version: 2.0.0.22
+2014-08-11T01:58:00: cmdline option: -logFile = C:\Users\PatrickBB\AppData\Local\Adobe\AAMUpdater\1.0\aamul.log
+2014-08-11T01:58:00: cmdline option: -logLevel = 2
+2014-08-11T01:58:00: StartupUtility : Loaded at startup/logon.
+2014-08-11T01:58:00: Non-admin user on Vista.. Checking for UAC now..
+2014-08-11T01:58:00: UCIsUpdaterEnabled : UpdaterIsEnabled.
+2014-08-11T01:58:00: Updater has never been run on the machine.
+2014-08-11T01:58:00: StartupUtility : Window is NOT Elapsed.
+2014-08-11T01:58:00: <<< Adobe Updater Log End <<<
+
+
+2014-08-11T04:54:24: >>> Adobe Updater Log Begin >>>
+2014-08-11T04:54:24: Application Version: 2.0.0.INDX( 	 -Z[¯           (   ø  è       .       Ï~ Ï        $   j p Z     Ä#    |ØÆw¶ÏšÙÆw¶ÏšÙÆw¶Ï|ØÆw¶Ï       À             T H 0 7 2 3 ~ 1 . P N G 0 0 . %$    p Z     Ä#    ¢½Çw¶ÏBDÇw¶ÏBDÇw¶Ï¢½Çw¶Ï       à             T H 1 7 8 6 ~ 1 . P N G 0 0 . W$    p Z     Ä#    xÔÈw¶Ï[Èw¶Ï[Èw¶ÏxÔÈw¶Ï       š             T H 1 D 8 8 ~ 1 . P N G 0 0 . E$   . p Z     Ä#    I•Çw¶ÏNV˜Çw¶ÏNV˜Çw¶ÏI•Çw¶Ï       «             T H 1 D D F ~ 1 . P N G 0 0  ^$   ) p Z     Ä#    Ÿ~RÈw¶Ï?TÈw¶Ï?TÈw¶ÏŸ~RÈw¶Ï       
+             T H 2 2 9 1 ~ 1 . P N G 0 0 . §    p Z     Ä#    ÆýHÇw¶Ïf„JÇw¶Ïf„JÇw¶ÏÆýHÇw¶Ï       î             T H 2 3 4 5 ~ 1 . P N G 0 0 . õ#    p Z     Ä#    ÐfÅw¶ÏºVhÅw¶ÏºVhÅw¶ÏÐfÅw¶Ï       6û              T H 2 5 4 6 ~ 1 . P N G 0 0 . H$   $ p Z     Ä#    r–ÄÇw¶ÏÆÇw¶ÏÆÇw¶Ïr–ÄÇw¶Ï       (             T H 2 D E B ~ 1 . P N G 0 0 . $   , p Z     Ä#    q^Æw¶Ï‘¢eÆw¶Ï‘¢eÆw¶Ïq^Æw¶Ï      ô             T H 2 E E C ~ 1 . P N G 0 0 . ô#    p Z     Ä#    §ÅOÅw¶ÏHLQÅw¶ÏHLQÅw¶Ï§ÅOÅw¶Ï       ‘þ              T H 3 0 F D ~ 1 . P N G 0 0 . F$    p Z     Ä#    ³­Çw¶ÏPÀ°Çw¶ÏPÀ°Çw¶Ï³­Çw¶Ï       °             T H 4 8 5 4 ~ 1 . P N G 0 0 . 
+$   A p Z     Ä#    SÿzÆw¶Ïô…|Æw¶Ïô…|Æw¶ÏSÿzÆw¶Ï 0     !             T H 4 B F 8 ~ 1 . P N G 0 0 . ,$   , p Z     Ä#    d2Çw¶Ï¡3Çw¶Ï¡3Çw¶Ïd2Çw¶Ï       ÿ             T H 4 E A D ~ 1 . P N G 0 0 .  $   p Z    Ä#    Hí Æw¶Ï‰úÆw¶Ï‰úÆw¶ÏHí Æw¶Ï      Ê             T H 5 9 B 8 ~ 1 . P N G 0 0 . ù#    p Z     Ä#    >“Åw¶Ï>“Åw¶Ï>“Åw¶Ï>“Åw¶Ï       þ÷              T H 5 F 0 2 ~ 1 . P N G 0 0 . $   ~p Z     Ä#    ¶â‘Æw¶ÏVi“Æw¶ÏVi“Æw¶Ï¶â‘Æw¶Ï 0     3              T H 6 6 6 1 ~ 1 . P N G 0 0 . #$    p Z     Ä#     SÇw¶Ï@ÚÇw¶Ï@ÚÇw¶Ï SÇw¶Ï                    T H 6 C B A ~ 1 . P N G 0 0 . þ#   * p Z     Ä#    †ëÅw¶Ï&íÅw¶Ï&íÅw¶Ï†ëÅw¶Ï       ý             T H 7 4 2 1 ~ 1 . P N G 0 0 . ]$     p Z     Ä#    =›;Èw¶ÏÝ!=Èw¶ÏÝ!=Èw¶Ï=›;Èw¶Ï       ¨             T H 7 7 C 5 ~ 1 . P N G 0 0 . ö#   & p Z     Ä#    Ü,|Åw¶Ï|³}Åw¶Ï|³}Åw¶ÏÜ,|Åw¶Ï       ©û              T H 7 A 7 A ~ 1 . P N G 0 0 .               Ä#    ÞöîÆw¶Ï~}ðÆw¶Ï~}ðÆw¶ÏÞöîÆw¶Ï       Þ             T H B 1 F E ~ 1 . P N G 0 0 . ý#   s p Z     Ä#    $­ÔÅw¶ÏÄ3ÖÅw¶ÏÄ3ÖÅw¶Ï$­ÔÅw¶Ï       ù              T H B E 4 0 ~ 1 . P N G 0 0 . :    p Z     Ä#    Æ¨Æw¶ ¸LªÆw¶Ï¸LªÆw¶ÏÆ¨Æw¶Ï 0     ž              T H C 0 5 2 ~ 1 . P N G 0 0 . T$   % p Z     Ä#    ñöÇw¶Ï¶wøÇw¶Ï¶wøÇw¶ÏñöÇw¶Ï       š             T H C 7 5 4 ~ 1 . P N G 0 0 . :$    p Z     Ä#    +KxÇw¶ÏËÑyÇw¶ÏËÑyÇw¶Ï+KxÇw¶Ï                    T H C D A D ~ 1 . P N G 0 0 . ü#    p Z     Ä#    bP¿Åw¶Ï×ÀÅw¶Ï×ÀÅw¶ÏbP¿Åw¶Ï       ö              T H D 9 B 8 ~ 1 . P N G 0 0 . Q$    p Z     Ä#    ´àÇw¶ÏT”áÇw¶ÏT”áÇw¶Ï´àÇw¶Ï       š             T H E 2 C C  1 . P N G 0 0 . $   O p Z     Ä#    ¯¤HÆw¶ÏO+JÆw¶ÏO+JÆw¶Ï¯¤HÆw¶Ï       æ             T H E 5 6 1 ~ 1 . P N G 0 0 . /$   Y p Z     Ä#    (á_Çw¶ÏÉgaÇw¶ÏÉgaÇw¶Ï(á_Çw¶Ï                    T H E 8 1 6 ~ 1 . P N G 0 0 . $   - p Z     Ä#    z©¿Æw¶Ï0ÁÆw¶Ï0ÁÆw¶Ïz©¿Æw¶Ï       Ì             T H E B B A ~ 1 . P N G 0 0 . $   - p Z     Ä#    MÁ1Æw¶ÏíG3Æw¶ÏíG3Æw¶ÏMÁ1Æw¶Ï       Ú             T H F 3 2 1 ~ 1 . P N G 0 0 . –   # x f     Ä#    y¨µÄw¶Ï/·Äw¶Ï/·Äw¶ y¨µÄw¶Ï       Å             t h u g f r o n t 0 0 0 0 0 . p n g Ïë#   2 x f     Ä#    |ÎÄw¶Ï™ÏÄw¶Ï™ÏÄw¶Ï|ÎÄw¶Ï       ß             t h u g f r o n t 0 0 0 0 1 . p n g   í#    x f     Ä#    ¡‡Åw¶Ïá”	Åw¶Ïá”	Åw¶Ï¡‡Åw¶Ï       ¥             t h u g f r o n t 0 0 0 0 2 . p n g 2 ò#   ù x f     Ä#    Cx Åw¶Ïãþ!Åw¶Ïãþ!Åw¶ÏCx Åw¶Ï      n             t h u g f r o n t 0 0 0 0 3 . p n g 2                                                                              INDX( 	 (C[¯          (   ¸  è       u 2 Ï  o . Ï        ô#    x f     Ä#    §ÅOÅw¶ÏHLQÅw¶ÏHLQÅw¶Ï§ÅOÅw¶Ï       ‘þ              t h u g f r o n t 0 0 0 0 5 . p n g 2 õ#    x f     Ä#    ÐfÅw¶ÏºVhÅw¶ÏºVhÅw¶ÏÐfÅw¶Ï       6û              t h u g f r o n t 0 0 0 0 6 . p n g 2 ö#   & x f     Ä#    Ü,|Åw¶Ï|³}Åw¶Ï|³}Åw¶ÏÜ,|Åw¶Ï       ©û              t h u g f r o n t 0 0 0 0 7 . p n g 2 ù#    x f     Ä#    >“Åw¶Ï>“Åw¶Ï>“Åw¶Ï>“Åw¶Ï       þ÷              t h  g f r o n t 0 0 0 0 8 . p n g 2 û#    x f     Ä#     m¨Åw¶Ï ó©Åw¶Ï ó©Åw¶Ï m¨Åw¶Ï       ªø              t h u g f r o n t 0 0 0 0 9 . p n g 2 ü#    x f     Ä#    bP¿Åw¶Ï×ÀÅw¶Ï×ÀÅw¶ÏbP¿Åw¶Ï       ö              t h u g f r o n t 0 0 0 1 0 . p n g 2 ý#   s x f     Ä#    $­ÔÅw¶ÏÄ3ÖÅw¶ÏÄ3ÖÅw¶Ï$­ÔÅw¶Ï       ù              t h u g f r o n t 0 0 0 1 1 . p n g 2 þ#   * x f     Ä#    †ëÅw¶Ï&íÅw¶Ï&íÅw¶Ï†ëÅw¶Ï       ý              t h u g f r o n t 0 0 0 1 2 . p n g   $   x f     Ä#    Hí Æw¶Ï‰úÆw¶Ï‰úÆw¶ÏHí Æw¶Ï      Ê             t h u g f r o n t 0 0 0 1 3 . p n g 2 $   . x f     Ä#    ëÝÆw¶Ï‹dÆw¶Ï‹dÆw¶ÏëÝÆw¶Ï      ‰
+             t h u g f r o n t 0 0 0 1 4 . p n g 2 $   - x f     Ä#    MÁ1Æw¶ÏíG3Æw¶ÏíG3Æw¶ÏMÁ1Æw¶Ï       Ú             t h u g f r o n t 0 0 0 1 5 . p n g 2 $   O x f     Ä#    ¯¤HÆw¶ÏO+JÆw¶ÏO+JÆw¶Ï¯¤HÆw¶Ï       æ             t h u g f r o n t 0 0 0 1 6 . p n g 2 $   , x f     Ä#    q^Æw¶ ‘¢eÆw¶Ï‘¢eÆw¶Ïq^Æw¶Ï       ô             t h u g f r o n t 0 0 0 1 7 . p n g 2 
+$   A x f     Ä#    SÿzÆw¶Ïô…|Æw¶Ïô…|Æw¶ÏSÿzÆw¶Ï 0     !             t h u g f r o n t 0 0 0 1 8 . p n g 2 $   ~x f     Ä#    ¶â‘Æw¶ÏVi“Æw¶ÏVi“Æw¶Ï¶â‘Æw¶Ï 0     3              t h u g f r o n t 0 0 0 1 9 . p n g 2 :    x f     Ä#    Æ¨Æw¶Ï¸LªÆw¶Ï¸LªÆw¶ÏÆ¨Æw¶Ï 0     ž              t h u g f r o n t 0 0 0 2 0 . p n g 2               Ä#    z©¿Æw¶Ï0ÁÆw¶Ï0ÁÆw¶Ïz©¿Æw¶Ï      Ì             t h u g f r o n t 0 0 0 2 1 . p n g 2 $   j x f     Ä#    |ØÆw¶ÏšÙÆw¶ÏšÙÆw¶Ï|ØÆw¶Ï       À             t h u g f r o n t 0 0 0 2 2 . p n g 2 "$    x f     Ä#    ÞöîÆw¶Ï~}ðÆw¶Ï~}ðÆw¶ÏÞöîÆw¶Ï       Þ             t h u g f r o n t 0 0 0 2 3 . p n g 2 #$    x f     Ä#     SÇw¶Ï@ÚÇw¶Ï@ÚÇw¶Ï SÇw¶Ï                    t h u g f r o n t 0 0 0 2 4 . p n g 2 %$    x f     Ä#    ¢½Çw¶ÏBDÇw¶ÏBDÇw¶Ï¢½Çw¶Ï       à             t h u g f r  n t 0 0 0 2 5 . p n g 2 ,$   , x f     Ä#    d2Çw¶Ï¡3Çw¶Ï¡3Çw¶Ïd2Çw¶Ï       ÿ             t h u g f r o n t 0 0 0 2 6 . p n g 2 §    x f     Ä#    ÆýHÇw¶Ïf„JÇw¶Ïf„JÇw¶ÏÆýHÇw¶Ï       î             t h u g f r o n t 0 0 0 2 7 . p n g 2 /$   Y x f     Ä#    (á_Çw¶ÏÉgaÇw¶ÏÉgaÇw¶Ï(á_Çw¶Ï                    t h u g f r o n t 0 0 0 2 8 . p n g 2 :$    x f     Ä#    +KxÇw¶ÏËÑyÇw¶ÏËÑyÇw¶Ï+KxÇw¶Ï                    t h u g f r o n t 0 0 0 2 9 . p n g 2 E$    x f     Ä#    I•Çw¶ÏNV˜Çw¶ÏNV˜Çw¶ÏI•Çw¶Ï       «             t h u g f r o n t 0 0 0 3 0 . p n g 2 F$    x f     Ä#    ³­Çw¶ÏPÀ°Çw¶ÏPÀ°Çw¶Ï³­Çw¶Ï       °             t h u g f r o n t 0 0 0 3 1 . p n g 2 H$   $ x f     Ä#    r–ÄÇw¶ÏÆÇw¶ÏÆÇw¶Ïr–ÄÇw¶Ï       (             t h u g f r o n t 0 0 0 3 2 . p n g 2 Q$    x f     Ä#    ´àÇw¶ÏT”áÇw¶ÏT”áÇw¶Ï´àÇw¶Ï       š             t h u g f r o n t 0 0 0 3 3 . p n g 2 –   # p Z     Ä#    y¨µÄw¶Ï/·Äw¶ /·Äw¶Ïy¨µÄw¶Ï       Å             T H U G F R ~ 1 . P N G       ë#   2 p Z     Ä#    |ÎÄw¶Ï™ÏÄw¶Ï™ÏÄw¶Ï|ÎÄw¶Ï       ß             T H U G F R ~ 2 . P N G       í#    p Z     Ä#    ¡‡Åw¶Ïá”	Åw¶Ïá”	Åw¶Ï¡‡Åw¶Ï       ¥             T H U G F R ~ 3 . P N G       ò#   ù p Z     Ä#    Cx Åw¶Ïãþ!Åw¶Ïãþ!Åw¶ÏCx Åw¶Ï      n             T H U G F R ~ 4 . P N G                                                                                                            INDX( 	 Z[¯          (   ð	  è       u 2 Ï                $   j x f     Ä#    |ØÆw¶ÏšÙÆw¶ÏšÙÆw¶Ï|ØÆw¶Ï       À             t h u g f r o n t 0 0 0 2 2 . p n g 2 "$    x f     Ä#    ÞöîÆw¶Ï~}ðÆw¶Ï~}ðÆw¶ÏÞöîÆw¶Ï       Þ             t h u g f r o n t 0 0 0 2 3 . p n g 2 #$    x f     Ä#     SÇw¶Ï@ÚÇw¶Ï@ÚÇw¶Ï SÇw¶Ï                    t h u g f r o n t 0 0 0 2 4 . p n g 2 %$    x f     Ä#    ¢½Çw¶ÏBDÇw¶ÏBDÇw¶Ï¢½Çw¶Ï       à             t h  g f r o n t 0 0 0 2 5 . p n g 2 ,$   , x f     Ä#    d2Çw¶Ï¡3Çw¶Ï¡3Çw¶Ïd2Çw¶Ï       ÿ             t h u g f r o n t 0 0 0 2 6 . p n g 2 §    x f     Ä#    ÆýHÇw¶Ïf„JÇw¶Ïf„JÇw¶ÏÆýHÇw¶Ï       î             t h u g f r o n t 0 0 0 2 7 . p n g 2 /$   Y x f     Ä#    (á_Çw¶ÏÉgaÇw¶ÏÉgaÇw¶Ï(á_Çw¶Ï                    t h u g f r o n t 0 0 0 2 8 . p n g 2 :$    x f     Ä#    +KxÇw¶ÏËÑyÇw¶ÏËÑyÇw¶Ï+KxÇw¶Ï                    t h u g f r o n t 0 0 0 2 9 . p n g  E$   . x f     Ä#    I•Çw¶ÏNV˜Çw¶ÏNV˜Çw¶ÏI•Çw¶Ï       «             t h u g f r o n t 0 0 0 3 0 . p n g 2 F$    x f     Ä#    ³­Çw¶ÏPÀ°Çw¶ÏPÀ°Çw¶Ï³­Çw¶Ï       °             t h u g f r o n t 0 0 0 3 1 . p n g 2 H$   $ x f     Ä#    r–ÄÇw¶ÏÆÇw¶ÏÆÇw¶Ïr–ÄÇw¶Ï       (             t h u g f r o n t 0 0 0 3 2 . p n g 2 Q$    x f     Ä#    ´àÇw¶ÏT”áÇw¶ÏT”áÇw¶Ï´àÇw¶Ï       š             t h u g f r o n t 0 0 0 3 3 . p n g 2 T$   % x f     Ä#    ñöÇw¶ ¶wøÇw¶Ï¶wøÇw¶ÏñöÇw¶Ï       š             t h u g f r o n t 0 0 0 3 4 . p n g 2 W$    x f     Ä#    xÔÈw¶Ï[Èw¶Ï[Èw¶ÏxÔÈw¶Ï       š             t h u g f r o n t 0 0 0 3 5 . p n g 2 X$    x f     Ä#    Ú·$Èw¶Ï{>&Èw¶Ï{>&Èw¶ÏÚ·$Èw¶Ï       š             t h u g f r o n t 0 0 0 3 6 . p n g 2 ]$     x f     Ä#    =›;Èw¶ÏÝ!=Èw¶ÏÝ!=Èw¶Ï=›;Èw¶Ï       ¨             t h u g f r o n t 0 0 0 3 7 . p n g 2 ^$   ) x f     Ä#    Ÿ~RÈw¶Ï?TÈw¶Ï?TÈw¶ÏŸ~RÈw¶Ï      
+             t h u g f r o n t 0 0 0 3 8 . p n g 2 –   # p Z     Ä#    y¨µÄw¶Ï/·Äw¶Ï/·Äw¶Ïy¨µÄw¶Ï       Å             T H U G F R ~ 1 . P N G       ë#   2 p Z     Ä#    |ÎÄw¶Ï™ÏÄw¶Ï™ÏÄw¶Ï|ÎÄw¶Ï       ß             T H U G F R ~ 2 . P N G       í#    p Z     Ä#    ¡‡Åw¶Ïá”	Åw¶Ïá”	Åw¶Ï¡‡Åw¶Ï       ¥             T H U G F R ~ 3 . P N G       ò#   ù p Z     Ä#    Cx Åw¶Ïãþ!Åw¶Ïãþ!Åw¶ÏCx Åw¶Ï      n             T H U G F R ~ 4 . P N G                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         INDX( 	 mQ[¯          (   8  è       .     Ï              ó#    p Z     Ä#    Eâ8Åw¶Ïåh:Åw¶Ïåh:Åw¶ÏEâ8Åw¶Ï      Ð             T H 8 A D D ~ 1 . P N G 0 0 . û#    p Z     Ä#     m¨Åw¶Ï ó©Åw¶Ï ó©Åw¶Ï m¨Åw¶Ï       ªø              T H A 4 4 6 ~ 1 . P N G 0 0 . "$    p Z     Ä#    ÞöîÆw¶Ï~}ðÆw¶Ï~}ðÆw¶ÏÞöîÆw¶Ï       Þ             T H B 1 F E ~ 1 . P N G 0 0 . ý#   s p Z     Ä#    $­ÔÅw¶ÏÄ3ÖÅw¶ÏÄ3ÖÅw¶Ï$­ÔÅw¶Ï       ù              T H B E 4 0 ~ 1 . P N G 0 0  :    p Z     Ä#    Æ¨Æw¶Ï¸LªÆw¶Ï¸LªÆw¶ÏÆ¨Æw¶Ï 0     ž              T H C 0 5 2 ~ 1 . P N G 0 0 . T$   % p Z     Ä#    ñöÇw¶Ï¶wøÇw¶Ï¶wøÇw¶ÏñöÇw¶Ï       š             T H C 7 5 4 ~ 1 . P N G 0 0 . :$    p Z     Ä#    +KxÇw¶ÏËÑyÇw¶ÏËÑyÇw¶Ï+KxÇw¶Ï                    T H C D A D ~ 1 . P N G 0 0 . ü#    p Z     Ä#    bP¿Åw¶Ï×ÀÅw¶Ï×ÀÅw¶ÏbP¿Åw¶Ï       ö              T H D 9 B 8 ~ 1 . P N G 0 0 . Q$    p Z     Ä#    ´àÇw¶ÏT”áÇw¶ÏT”áÇw¶Ï´àÇw¶Ï      š             T H E 2 C C ~ 1 . P N G 0 0 . $   O p Z     Ä#    ¯¤HÆw¶ÏO+JÆw¶ÏO+JÆw¶Ï¯¤HÆw¶Ï       æ             T H E 5 6 1 ~ 1 . P N G 0 0 . /$   Y p Z     Ä#    (á_Çw¶ÏÉgaÇw¶ÏÉgaÇw¶Ï(á_Çw¶Ï                    T H E 8 1 6 ~ 1 . P N G 0 0 . $   - p Z     Ä#    z©¿Æw¶Ï0ÁÆw¶Ï0ÁÆw¶Ïz©¿Æw¶Ï       Ì             T H E B B A ~ 1 . P N G 0 0 . X$    p Z     Ä#    Ú·$Èw¶Ï{>&Èw¶Ï{>&Èw¶ÏÚ·$Èw¶Ï       š             T H F 1 2 0 ~ 1 . P N G 0 0 . $   - p Z    Ä#    MÁ1Æw¶ÏíG3Æw¶ÏíG3Æw¶ÏMÁ1Æw¶Ï       Ú             T H F 3 2 1 ~ 1 . P N G 0 0 . –   # x f     Ä#    y¨µÄw¶Ï/·Äw¶Ï/·Äw¶Ïy¨µÄw¶Ï       Å             t h u g f r o n t 0 0 0 0 0 . p n g Ïë#   2 x f     Ä#    |ÎÄw¶Ï™ÏÄw¶Ï™ÏÄw¶Ï|ÎÄw¶Ï       ß             t h u g f r o n t 0 0 0 0 1 . p n g   í#    x f     Ä#    ¡‡Åw¶Ïá”	Åw¶Ïá”	Åw¶Ï¡‡Åw¶Ï       ¥             t h u g f r o n t 0 0 0 0 2 . p n g 2 ò#   ù x f     Ä#    Cx Åw¶Ïãþ!Åw¶Ïãþ!Åw¶ÏCx Åw¶       n             t h u g f r o n t 0 0 0 0 3 . p n g 2                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           INDX( 	 2L[¯          (   ¸  è                            $   . x Z    Ä#    ëÝÆw¶Ï‹dÆw¶Ï‹dÆw¶ÏëÝÆw¶Ï      ‰
+             T H 8 0 D 9 ~ 1 . P N G 0 0 .         ó#    € f    Ä#    Eâ8Åw¶Ïåh:Åw¶Ïåh:Åw¶ÏEâ8Åw¶Ï      Ð             t h u g f r o n t 0 0 0 0 4 . p n g 2        $   - € f    Ä#    z©¿Æw¶Ï0ÁÆw¶Ï0ÁÆw¶Ïz©¿Æw¶Ï       Ì             t h u g f r o n t 0 0 0 2 1 . p n g 2                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     <?xml version="1.0" encoding="utf-8"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0">
+  <assemblyIdentity name="5ea0e4e395a98b6c50f0c834dc1d35ae" version="6.1.7601.18551" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+  <deployment />
+  <dependency discoverable="false">
+    <dependentAssembly dependencyType="install">
+      <assemblyIdentity name="Microsoft-Windows-Application-Experience-Telemetry-SDBs" version="6.1.7601.18551" processorArchitecture="amd64" language="neutral" buildType="release" publicKeyToken="31bf3856ad364e35" versionScope="nonSxS" />
+    </dependentAssembly>
+  </dependency>
+</assembly>                                                                                                                                                                                                                                                                                                        src="FrameMiddle.html" frameborder="0" border="0" marginwidth="0" marginheight="0" scrolling="no" width="205" height="114"> </iframe>
+        </td>
+      </tr>
+      <tr>
+        <td height="1" bgcolor="#9EA1A3"><img src="spacer.gif" width="1" height="1"></td>
+      </tr>
+      <tr>
+        <td height="17" align="center"><iframe name="frame3" src="FrameBottom.html" frameborder="0" border="0" marginwidth="0" marginheight="0" scrolling="no" width="205" height="17"></iframe>
+        </td>
+      </tr>
+      <tr>
+        <td height="1" align="center" bgcolor="#676767"><img src="spacer.gif" width="1" height="1"></td>
+      </tr>
+    </table></td>
+  </tr>
+</table>
+</body>
+</html>                                                                                                                                                                                                                                                                                                                                     tCallbacks() {
+        }
+    }
+
+    public class XmlSerializationReaderCCmdExec : System.Xml.Serialization.XmlSerializationReader {
+
+        public object Read3_CCmdExec() {
+            object o = null;
+            Reader.MoveToContent();
+            if (Reader.NodeType == System.Xml.XmlNodeType.Element) {
+                if (((object) Reader.LocalName == (object)id1_CCmdExec && (object) Reader.NamespaceURI == (object)id2_Item)) {
+                    o = Read2_CCmdExec(true, true);
+                }
+                else {
+                    throw CreateUnknownNodeException();
+                }
+            }
+            else {
+                UnknownNode(null, @":CCmdExec");
+            }
+            return (object)o;
+        }
+
+        global::libTMachInfo.CCmdExec Read2_CCmdExec(bool isNullable, bool checkType) {
+            System.Xml.XmlQualifiedName xsiType = checkType ? GetXsiType() : null;
+            bool isNull = false;
+            if (isNullable) isNull = ReadNull();
+            if (checkType) {
+            if (xsiType == null || ((object) ((System.Xml.XmlQualifiedName)xsiType).Name == (object)id1_CCmdExec && (object) ((System.Xml.XmlQualifiedName)xsiType).Namespace == (object)id2_Item)) {
+            }
+            else
+                throw CreateUnknownTypeException((System.Xml.XmlQualifiedName)xsiType);
+            }
+            if (isNull) return null;
+            global::libTMachInfo.CCmdExec o;
+            o
